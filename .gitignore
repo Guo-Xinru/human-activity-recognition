@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm
+.idea/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Unit test / coverage reports
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# mypy
+.mypy_cache/
+
+# Dataset directories (not committed, download from UCI)
+HAPT_dataset/
+dataset/
+Data/
+
+# Training outputs (generated at runtime)
+wandb/
+experiments/
+runs/
+
+# Android build artifacts
+android_app/.buildozer/
+android_app/bin/
