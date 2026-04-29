@@ -15,7 +15,7 @@ flags.DEFINE_string('model_index', '1', 'Choose your model from the Model index.
 flags.DEFINE_string('Mode', 'Train', 'Specify whether to Train or Evaluate a model.')
 flags.DEFINE_string('Sensor_pos', '6', 'Select which sensor will be used.')
 positions = {'1': 'chest', '2': 'head', '3': 'shin', '4': 'thigh', '5': 'upperarm', '6': 'waist', '7': 'forearm'}
-flags.DEFINE_string('wandb_login', '8284b8969d481810475eec586a359a2accdd1fc6', 'Insert personal Login-Code')
+flags.DEFINE_string('wandb_login', '', 'WandB API key (required, get it from wandb.ai/authorize)')
 
 FLAGS(sys.argv)
 

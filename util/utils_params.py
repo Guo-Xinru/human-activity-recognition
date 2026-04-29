@@ -18,7 +18,7 @@ def gen_run_folder(Mode, previous_ckpt_fn, path_model_id, source_data, selected_
         if os.path.dirname(__file__).startswith('/'):
             path_home = "/home/data"
         else:
-            path_home = "C:/Users/jonasV/dl-lab-21w-team18/Data"
+            path_home = "Data"
 
         path_model_root = os.path.abspath(os.path.join(os.path.dirname(__file__),
                                                        os.pardir, os.pardir,

@@ -1,7 +1,7 @@
 #!/bin/bash -l
 
 # Slurm parameters
-#SBATCH --job-name=Yitian_Shi
+#SBATCH --job-name=har-training
 #SBATCH --output=job_name-%j.%N.out
 #SBATCH --time=1-00:00:00
 #SBATCH --gpus=1

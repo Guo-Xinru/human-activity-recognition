@@ -19,6 +19,4 @@ buildozer android deploy run
 
 Normally it will run without any Problem 
 
-If there is any pass Problem with Android system please contact to that email adresss
-
-herrmonet@gmail.com
+If there is any pass Problem with Android system please open an issue on GitHub.

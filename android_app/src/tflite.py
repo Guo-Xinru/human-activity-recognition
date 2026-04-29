@@ -64,8 +64,8 @@ def convert_h5_to_tflite(h5_model_path, tflite_model_path, enable_quantization=F
 
 
 # Define paths to your model files
-h5_model_path = "/home/kusabi/DL_Labor/dl-lab-24w-team06/Android_APP/best.complete_model.h5"  # Path to your .h5 model
-tflite_model_path = "/home/kusabi/DL_Labor/dl-lab-24w-team06/Android_APP/model.tflite"  # Path to save .tflite model
+h5_model_path = "best.complete_model.h5"  # Path to your .h5 model
+tflite_model_path = "model.tflite"  # Path to save .tflite model
 
 # Convert the model with optional quantization
 convert_h5_to_tflite(h5_model_path, tflite_model_path, enable_quantization=True)
